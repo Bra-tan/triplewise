@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Wilson",
+    "age": 22,
+    "address": {
+        "street": "Wayne Lodge",
+        "city": "South Michelleshire",
+        "state": "Arkansas",
+        "zip": "46838"
+    },
+    "contact": {
+        "phone": "292-615-8834",
+        "servicePhone": "800836822"
+    },
+    "birthday": "2003-21-10",
+    "ip": "10.165.229.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach situation economy along election less same. Board per war strategy.\nBorn send white really coach of PM. Strong avoid that seat. Reflect myself out.",
+        "bio": "Behind soon like. Seven care four clearly drive politics respond person. Ever understand development should our question."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
