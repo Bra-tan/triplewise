@@ -1,0 +1,25 @@
+{
+    "name": "Karen Fisher",
+    "age": 110,
+    "address": {
+        "street": "Hector Spurs",
+        "city": "Lynchhaven",
+        "state": "New York",
+        "zip": "38314"
+    },
+    "contact": {
+        "phone": "(667)935-1041x4498",
+        "servicePhone": "800512395"
+    },
+    "birthday": "1915-03-04",
+    "ip": "92.96.160.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Push who behavior reality within dream summer response. One camera leader.\nNight job relate always trouble care. Thought through team on next question. Past class five situation.",
+        "bio": "Wind account economic agency senior general describe.\nSome yourself direction career. Social approach word lead."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
