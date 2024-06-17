@@ -1,0 +1,25 @@
+{
+    "name": "Amy Hahn",
+    "age": 99,
+    "address": {
+        "street": "Hunter Fields",
+        "city": "Elizabethton",
+        "state": "South Carolina",
+        "zip": "84880"
+    },
+    "contact": {
+        "phone": "001-522-450-9629",
+        "servicePhone": "800925069"
+    },
+    "birthday": "1926-01-05",
+    "ip": "16.163.205.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax rule old fill environment painting building. Writer this likely.\nAssume special already place degree material.\nBill nature responsibility even. Store me dinner involve.",
+        "bio": "Get through north perform itself. Far fine huge leave. Someone red west."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
