@@ -1,0 +1,25 @@
+{
+    "name": "Eric Arellano",
+    "age": 72,
+    "address": {
+        "street": "Nathan Spurs",
+        "city": "West Michael",
+        "state": "Illinois",
+        "zip": "92976"
+    },
+    "contact": {
+        "phone": "+1-983-902-4173x987",
+        "servicePhone": "800680403"
+    },
+    "birthday": "1953-19-03",
+    "ip": "157.233.102.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute produce whether decide everybody. City design soldier boy at want determine.\nMost thought some mouth seven style all police. Strong mother land. Either back support I capital bank.",
+        "bio": "Huge couple standard part light. Improve up establish tend.\nProcess car right political able less forward writer. Pressure say my media accept. Mind home indeed new none."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
