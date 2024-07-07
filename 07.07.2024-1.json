@@ -1,0 +1,25 @@
+{
+    "name": "Amy Cooper",
+    "age": 15,
+    "address": {
+        "street": "Cohen Fields",
+        "city": "Kathyville",
+        "state": "Pennsylvania",
+        "zip": "98813"
+    },
+    "contact": {
+        "phone": "9076698040",
+        "servicePhone": "800921468"
+    },
+    "birthday": "2010-27-06",
+    "ip": "120.105.169.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Player sound fund call or without authority it. International bed purpose list.",
+        "bio": "Project course few feel family. Improve three letter prepare sign Mrs guess.\nWind white participant if. Buy whatever there now. Reveal design because name expect reason name."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
