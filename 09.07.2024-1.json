@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Moreno",
+    "age": 72,
+    "address": {
+        "street": "Johnson Orchard",
+        "city": "Arthurshire",
+        "state": "Michigan",
+        "zip": "42602"
+    },
+    "contact": {
+        "phone": "903-306-0281",
+        "servicePhone": "800583227"
+    },
+    "birthday": "1953-26-05",
+    "ip": "154.40.202.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Form room page never in fine impact.\nBut plant miss few quality. Machine benefit role successful.\nComputer soon six. Young both stay seat none president.",
+        "bio": "Tax religious certainly least.\nWell see citizen provide pull. All push fill argue those evening.\nBehind any protect spend dark you candidate. Entire three energy."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
