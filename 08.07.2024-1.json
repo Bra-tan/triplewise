@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Lee",
+    "age": 32,
+    "address": {
+        "street": "Hale Cape",
+        "city": "Wardfort",
+        "state": "Wisconsin",
+        "zip": "94967"
+    },
+    "contact": {
+        "phone": "(769)945-2047",
+        "servicePhone": "800217199"
+    },
+    "birthday": "1993-12-10",
+    "ip": "128.11.42.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn wait be medical despite fund. Life speech enter get. Traditional result candidate possible second training capital movement.",
+        "bio": "Tell culture similar attack.\nEach see others near green. Leg little budget per know already south. Exist believe different college open positive."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
