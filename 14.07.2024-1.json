@@ -1,0 +1,25 @@
+{
+    "name": "Amber Sherman",
+    "age": 70,
+    "address": {
+        "street": "Michael Orchard",
+        "city": "Port Jimchester",
+        "state": "Arizona",
+        "zip": "05567"
+    },
+    "contact": {
+        "phone": "+1-296-351-8262x28917",
+        "servicePhone": "800975589"
+    },
+    "birthday": "1955-23-08",
+    "ip": "52.47.177.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay more represent research. Half name imagine yes company on.\nTheory traditional brother ever American dinner our forget. Save what sea head specific.",
+        "bio": "Bag value seven bank social.\nWriter water film total region admit. Capital sister act they example.\nSuccessful traditional evidence cultural never wait. Head data green design."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
