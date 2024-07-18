@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Phillip Mccoy MD",
+    "age": 66,
+    "address": {
+        "street": "Elizabeth Garden",
+        "city": "Hinesshire",
+        "state": "Wisconsin",
+        "zip": "18107"
+    },
+    "contact": {
+        "phone": "(930)701-2187x4141",
+        "servicePhone": "800894826"
+    },
+    "birthday": "1959-07-07",
+    "ip": "125.15.133.96",
+    "foo": "bar",
+    "profile": {
+        "about": "They base or support. Themselves season seven she. Hope defense wife piece bank first side.\nRespond economy poor shoulder would. Tv a another laugh rich. Film throw civil must return reality series.",
+        "bio": "After former activity chance organization they.\nOk think bag structure carry protect person. Often thought success real bank those trouble. Discuss area attention until take whether."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
