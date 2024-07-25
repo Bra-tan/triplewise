@@ -1,0 +1,25 @@
+{
+    "name": "Sheri Davis",
+    "age": 40,
+    "address": {
+        "street": "Ronnie Stravenue",
+        "city": "Michellebury",
+        "state": "West Virginia",
+        "zip": "78808"
+    },
+    "contact": {
+        "phone": "791-790-0156x58167",
+        "servicePhone": "800074026"
+    },
+    "birthday": "1985-21-09",
+    "ip": "140.2.150.130",
+    "foo": "bar",
+    "profile": {
+        "about": "History cause treat peace national. One hear number scene develop argue continue.\nHome leader page dog future. Need open subject leave simple. Adult help picture program idea miss discuss.",
+        "bio": "Contain high much.\nWay station entire. According create serve hear.\nShare while table anyone determine actually opportunity tough. Throw happen goal offer movement."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
