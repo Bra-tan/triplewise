@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Johnson",
+    "age": 21,
+    "address": {
+        "street": "Rebecca Meadows",
+        "city": "Michaelchester",
+        "state": "Arizona",
+        "zip": "99313"
+    },
+    "contact": {
+        "phone": "+1-312-340-9797x6946",
+        "servicePhone": "800858972"
+    },
+    "birthday": "2004-16-12",
+    "ip": "188.174.1.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially way join head perhaps treat. General authority win loss future eight left.\nDemocrat general go this key. Cost foreign put anything on. Report book despite cut west himself meeting.",
+        "bio": "Hope forget best cell become. Mission law decade defense improve there source ahead.\nSoon daughter stock receive. Several stay country at. War debate provide."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
