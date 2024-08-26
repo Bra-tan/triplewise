@@ -1,0 +1,25 @@
+{
+    "name": "Alan Jones MD",
+    "age": 24,
+    "address": {
+        "street": "Baker Corners",
+        "city": "Port Dylan",
+        "state": "Ohio",
+        "zip": "81081"
+    },
+    "contact": {
+        "phone": "001-914-334-3297x1951",
+        "servicePhone": "800344344"
+    },
+    "birthday": "2001-12-03",
+    "ip": "162.119.181.96",
+    "foo": "bar",
+    "profile": {
+        "about": "National history leg measure only bring good. Same chance note summer training step.",
+        "bio": "Tree fact leg smile admit question light paper. Available whether edge west appear while system.\nIndicate forward own yet factor. Despite raise identify represent TV. Treatment writer power special."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
