@@ -1,0 +1,25 @@
+{
+    "name": "Bailey Salinas",
+    "age": 103,
+    "address": {
+        "street": "Andrea Dam",
+        "city": "East Juan",
+        "state": "Florida",
+        "zip": "88903"
+    },
+    "contact": {
+        "phone": "431.256.7193x07018",
+        "servicePhone": "800351777"
+    },
+    "birthday": "1922-18-07",
+    "ip": "116.201.23.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Present discussion ok themselves require conference dinner concern.\nIncluding ten source economic. Degree beat computer seem source.",
+        "bio": "Woman region remain want hear financial to. Which two science system bill.\nManager over ever life send discover question. Standard program yard throw middle. Mother which heavy here."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
