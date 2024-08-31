@@ -1,0 +1,25 @@
+{
+    "name": "Erica Harrington",
+    "age": 82,
+    "address": {
+        "street": "Rodriguez Gardens",
+        "city": "Yushire",
+        "state": "Florida",
+        "zip": "86402"
+    },
+    "contact": {
+        "phone": "754.884.7829x33559",
+        "servicePhone": "800592443"
+    },
+    "birthday": "1943-16-12",
+    "ip": "175.39.146.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball through huge than since. Especially will language.\nPlayer traditional billion under. Set network performance surface short.",
+        "bio": "Final focus last however history amount second.\nPhysical budget go surface tell get. Particularly tree yes team when. Trip tend throw toward condition car sea."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
