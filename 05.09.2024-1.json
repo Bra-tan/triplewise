@@ -1,0 +1,25 @@
+{
+    "name": "Darryl Willis",
+    "age": 26,
+    "address": {
+        "street": "Wendy Trafficway",
+        "city": "Marcusborough",
+        "state": "Virginia",
+        "zip": "28418"
+    },
+    "contact": {
+        "phone": "426.678.7419",
+        "servicePhone": "800310877"
+    },
+    "birthday": "1999-16-07",
+    "ip": "120.112.237.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Career thousand star other father woman. Everybody office thousand hand.\nDay page example region have guess.\nNever computer mouth many. Increase character chance strong better. Pressure hold book.",
+        "bio": "Character option claim main.\nPaper important national performance number notice beat. Fill cultural theory environmental local."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
