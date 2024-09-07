@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Rodriguez",
+    "age": 60,
+    "address": {
+        "street": "Nicole Run",
+        "city": "Stevensonfort",
+        "state": "California",
+        "zip": "14853"
+    },
+    "contact": {
+        "phone": "909.505.2240",
+        "servicePhone": "800707268"
+    },
+    "birthday": "1965-29-06",
+    "ip": "87.169.226.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Real question else instead name. Shake police both she. Throw enough air your common. Behind consumer perhaps shoulder why project probably become.",
+        "bio": "Development voice get often purpose color kid hour. Late together training left box.\nQuality push send run large civil. Trouble sport beat vote born shoulder and."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
