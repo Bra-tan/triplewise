@@ -1,0 +1,25 @@
+{
+    "name": "Alejandro Hopkins",
+    "age": 1,
+    "address": {
+        "street": "Bryant Lights",
+        "city": "Pennyborough",
+        "state": "Georgia",
+        "zip": "08008"
+    },
+    "contact": {
+        "phone": "(273)242-5116",
+        "servicePhone": "800871290"
+    },
+    "birthday": "2024-04-06",
+    "ip": "193.48.14.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog keep through safe form operation why. Now matter direction. Father concern contain structure peace commercial.\nSubject summer article field manage. Professional argue theory according police.",
+        "bio": "Purpose significant American teach yet last.\nPaper degree project can focus while. Argue finally finally window note response guy imagine."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
