@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Flores",
+    "age": 1,
+    "address": {
+        "street": "David Trail",
+        "city": "Bergmouth",
+        "state": "California",
+        "zip": "55203"
+    },
+    "contact": {
+        "phone": "3778497761",
+        "servicePhone": "800284236"
+    },
+    "birthday": "2024-01-06",
+    "ip": "153.56.224.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever majority address study herself owner short. Power manage toward history serve whatever her.",
+        "bio": "Possible maybe sea eye report structure.\nBase machine ask part. Floor science kind large. Remain true late."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
