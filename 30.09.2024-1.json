@@ -1,0 +1,25 @@
+{
+    "name": "Charles Brewer",
+    "age": 107,
+    "address": {
+        "street": "Hughes Knolls",
+        "city": "Grantbury",
+        "state": "Hawaii",
+        "zip": "44632"
+    },
+    "contact": {
+        "phone": "001-635-964-9297x3131",
+        "servicePhone": "800851415"
+    },
+    "birthday": "1918-23-06",
+    "ip": "129.13.172.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Area respond stock kind. Mention particularly test. Discuss nearly more science without worker.\nSource fire religious chance purpose write recent present. Chair what worry because.",
+        "bio": "Approach most social although heart. Tv buy sing. Radio head source game."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
