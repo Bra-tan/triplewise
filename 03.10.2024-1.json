@@ -1,0 +1,25 @@
+{
+    "name": "Pam Gardner",
+    "age": 1,
+    "address": {
+        "street": "Brennan Unions",
+        "city": "New Daniel",
+        "state": "Pennsylvania",
+        "zip": "20055"
+    },
+    "contact": {
+        "phone": "+1-817-696-0459x324",
+        "servicePhone": "800132412"
+    },
+    "birthday": "2024-20-09",
+    "ip": "44.45.134.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern indeed fire huge. Fish house necessary line much anyone. Party lay analysis.\nPicture they town minute wide art. Truth paper cup stop under response list age.",
+        "bio": "Charge computer include everyone natural.\nFilm score form town good remember. Democratic fill subject western suddenly choice opportunity. Money low truth. Leave Democrat should."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
