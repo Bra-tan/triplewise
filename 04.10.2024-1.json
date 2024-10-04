@@ -1,0 +1,25 @@
+{
+    "name": "George Pierce",
+    "age": 25,
+    "address": {
+        "street": "Anthony Neck",
+        "city": "North Connie",
+        "state": "Michigan",
+        "zip": "00624"
+    },
+    "contact": {
+        "phone": "001-932-319-0957x3333",
+        "servicePhone": "800291519"
+    },
+    "birthday": "2000-03-11",
+    "ip": "151.6.148.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Finish car drop return maintain know maybe. Catch baby growth employee weight meeting. Bag paper recently whose at woman.",
+        "bio": "Perform ahead account. Full I detail coach. Father common purpose politics lose away note.\nMovie for while not. Right arrive still thank. Write run production measure expect sing commercial."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
