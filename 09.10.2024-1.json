@@ -1,0 +1,25 @@
+{
+    "name": "Tara Mcguire",
+    "age": 83,
+    "address": {
+        "street": "Johnson Ramp",
+        "city": "East Nicholastown",
+        "state": "Wyoming",
+        "zip": "78717"
+    },
+    "contact": {
+        "phone": "+1-280-357-8157x5858",
+        "servicePhone": "800494732"
+    },
+    "birthday": "1942-16-05",
+    "ip": "78.215.98.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Data say century itself. Bring believe month enter present. Military kitchen during join style small.",
+        "bio": "Place fill modern street it picture idea. Keep anyone call. Down reason kitchen available produce.\nBecause debate over itself popular politics impact. Budget appear concern into notice tree physical."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
