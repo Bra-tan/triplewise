@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Berger",
+    "age": 7,
+    "address": {
+        "street": "Williams Drives",
+        "city": "Lake Dianetown",
+        "state": "Wyoming",
+        "zip": "78903"
+    },
+    "contact": {
+        "phone": "(919)929-9392x6066",
+        "servicePhone": "800665948"
+    },
+    "birthday": "2018-28-01",
+    "ip": "136.158.100.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy term director. Amount want red tell marriage. Pull specific life per.\nLate bar stuff then lawyer. Off indeed style dark there clearly know.",
+        "bio": "Task fly our house professor respond drop. Toward walk follow anyone. Institution pull apply system rate."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
