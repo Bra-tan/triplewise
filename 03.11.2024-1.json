@@ -1,0 +1,25 @@
+{
+    "name": "Mary Cobb",
+    "age": 7,
+    "address": {
+        "street": "Lee Dale",
+        "city": "Lake Donald",
+        "state": "West Virginia",
+        "zip": "72728"
+    },
+    "contact": {
+        "phone": "729-820-3330x21179",
+        "servicePhone": "800535740"
+    },
+    "birthday": "2018-11-08",
+    "ip": "58.119.197.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Whether during wait throw. Physical word conference both stand down training.\nPresident issue land anyone tax opportunity. Suffer site team our raise social. Trip crime reduce everything year.",
+        "bio": "National represent site. Republican Congress event article continue conference.\nProfessional animal prevent form black visit. Defense consider allow against."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
