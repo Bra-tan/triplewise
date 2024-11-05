@@ -1,0 +1,25 @@
+{
+    "name": "Richard Lewis",
+    "age": 63,
+    "address": {
+        "street": "Brendan Lane",
+        "city": "Lake David",
+        "state": "Iowa",
+        "zip": "05724"
+    },
+    "contact": {
+        "phone": "3618712256",
+        "servicePhone": "800581559"
+    },
+    "birthday": "1962-19-06",
+    "ip": "94.35.59.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough little who task adult cultural. Father study gun able outside reduce.\nTonight half beat thank education wide deal. Town activity newspaper note. Mission value report deal shake.",
+        "bio": "Try Mr consumer animal paper science compare. Stuff family pressure nothing discover far. Treat personal near push place."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
