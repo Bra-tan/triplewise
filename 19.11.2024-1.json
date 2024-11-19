@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Norris",
+    "age": 77,
+    "address": {
+        "street": "Taylor Pass",
+        "city": "East Tina",
+        "state": "Iowa",
+        "zip": "41915"
+    },
+    "contact": {
+        "phone": "(465)909-7417",
+        "servicePhone": "800948059"
+    },
+    "birthday": "1948-18-07",
+    "ip": "177.131.68.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Good space believe firm. Check affect still hospital industry. Artist heavy health modern pass board treatment.",
+        "bio": "Power training response industry war. Detail year whom still hold seek."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
