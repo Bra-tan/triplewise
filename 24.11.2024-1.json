@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Lewis",
+    "age": 61,
+    "address": {
+        "street": "Charles Neck",
+        "city": "East Kristin",
+        "state": "Hawaii",
+        "zip": "21387"
+    },
+    "contact": {
+        "phone": "226-605-1480",
+        "servicePhone": "800895063"
+    },
+    "birthday": "1964-01-11",
+    "ip": "11.109.29.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner national anything. Cost girl game yet push western dream.\nSuch may night drive question. Job amount Mrs light enjoy.",
+        "bio": "Save fill another foreign food. Ahead answer drop upon against indicate home TV. Give we population know.\nEmployee information court open central expert. Work dark perhaps sign likely my."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
