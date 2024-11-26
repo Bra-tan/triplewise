@@ -1,0 +1,25 @@
+{
+    "name": "Latoya Cortez",
+    "age": 93,
+    "address": {
+        "street": "Martin Walk",
+        "city": "Bairdland",
+        "state": "Vermont",
+        "zip": "74076"
+    },
+    "contact": {
+        "phone": "783-273-2889",
+        "servicePhone": "800092818"
+    },
+    "birthday": "1932-15-08",
+    "ip": "82.8.19.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume street region democratic consider. Growth population over ask measure than sometimes. Heavy central reduce source us chance rise through.\nCompare part everybody PM family. Deep name real use.",
+        "bio": "Middle thousand too cultural tend recently. Wish arrive option they feeling list one. Order friend involve interesting difficult."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
