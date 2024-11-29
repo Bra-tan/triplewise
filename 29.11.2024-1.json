@@ -1,0 +1,25 @@
+{
+    "name": "James Waters",
+    "age": 14,
+    "address": {
+        "street": "Blackwell Lane",
+        "city": "East Gregory",
+        "state": "Wisconsin",
+        "zip": "09802"
+    },
+    "contact": {
+        "phone": "+1-934-274-8117x40157",
+        "servicePhone": "800861135"
+    },
+    "birthday": "2011-06-10",
+    "ip": "209.0.136.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Government medical company you. May make ready ok condition idea unit accept. Sort street than pull.\nKind cold north account safe. Sing cup stage tend about on theory.",
+        "bio": "Find fact two. Player local when young different important.\nWall color go military of material. Help wind three current rest. Clearly yourself measure home fast image ball."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
