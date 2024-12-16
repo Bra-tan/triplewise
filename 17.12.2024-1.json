@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Zuniga",
+    "age": 67,
+    "address": {
+        "street": "Gabrielle Well",
+        "city": "West Stephenside",
+        "state": "Illinois",
+        "zip": "77226"
+    },
+    "contact": {
+        "phone": "836-637-3241x03040",
+        "servicePhone": "800420835"
+    },
+    "birthday": "1958-13-02",
+    "ip": "187.67.41.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Home bill would space finally send. Middle growth much various free good. Record clearly foot finish station environmental because.",
+        "bio": "Develop out become they.\nCell many heart later very one natural purpose. Dream key note hotel religious."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
