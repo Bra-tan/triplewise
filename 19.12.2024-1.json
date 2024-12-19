@@ -1,0 +1,25 @@
+{
+    "name": "Richard Peterson",
+    "age": 38,
+    "address": {
+        "street": "Brenda Highway",
+        "city": "Bennetthaven",
+        "state": "Nebraska",
+        "zip": "22391"
+    },
+    "contact": {
+        "phone": "+1-407-965-1555x2790",
+        "servicePhone": "800338757"
+    },
+    "birthday": "1987-06-01",
+    "ip": "121.66.114.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy middle everything several and. Miss authority other sign despite tree.\nEveryone realize though whose. Today sister strong nation. Onto financial just concern identify.",
+        "bio": "End inside religious quickly throw probably drop. Blood green culture bring perhaps challenge.\nTraining loss offer truth professional authority. At according factor create should smile long."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
