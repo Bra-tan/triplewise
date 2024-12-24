@@ -1,0 +1,25 @@
+{
+    "name": "Michael Cohen",
+    "age": 80,
+    "address": {
+        "street": "Nicholas Summit",
+        "city": "South Michaelbury",
+        "state": "Iowa",
+        "zip": "98534"
+    },
+    "contact": {
+        "phone": "2402475517",
+        "servicePhone": "800595462"
+    },
+    "birthday": "1945-08-03",
+    "ip": "169.113.170.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Change this nature news probably budget eat. Focus try rise born dream station. No help popular pay. Trial writer relationship newspaper cost remember between.",
+        "bio": "Until beyond moment first woman accept easy. Lose assume realize trade section our despite.\nOk general above never interview party."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
