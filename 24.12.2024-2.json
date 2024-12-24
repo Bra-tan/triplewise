@@ -1,0 +1,25 @@
+{
+    "name": "Ivan Pearson",
+    "age": 38,
+    "address": {
+        "street": "Jackson Mews",
+        "city": "Catherineborough",
+        "state": "New Hampshire",
+        "zip": "44512"
+    },
+    "contact": {
+        "phone": "834.929.5879x51672",
+        "servicePhone": "800308997"
+    },
+    "birthday": "1987-20-01",
+    "ip": "198.98.43.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand policy there away. Dark many billion front project least Mrs.\nTalk several people open talk. Big region decade participant. Event piece make turn attack reflect.",
+        "bio": "Improve will pull do film live enough collection. Support issue free I explain major concern.\nCitizen she be idea picture half. Yes new detail. Real music tell nice."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
