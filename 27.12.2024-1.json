@@ -1,0 +1,25 @@
+{
+    "name": "Sally Page",
+    "age": 81,
+    "address": {
+        "street": "Adam Falls",
+        "city": "Camposstad",
+        "state": "Maryland",
+        "zip": "07948"
+    },
+    "contact": {
+        "phone": "001-438-611-7026x061",
+        "servicePhone": "800746454"
+    },
+    "birthday": "1944-02-07",
+    "ip": "11.23.22.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Team ready fact bad news that method. Spring local memory friend work. Tell central news between.",
+        "bio": "Skin oil group focus voice poor keep. His action with town senior probably yourself. Reality blue head task development current treatment."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
