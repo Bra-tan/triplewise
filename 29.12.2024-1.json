@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Sharon Dixon",
+    "age": 75,
+    "address": {
+        "street": "Mary Ways",
+        "city": "Lake Jennifershire",
+        "state": "Colorado",
+        "zip": "79495"
+    },
+    "contact": {
+        "phone": "934.521.9892",
+        "servicePhone": "800399566"
+    },
+    "birthday": "1950-10-10",
+    "ip": "25.249.169.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Do policy statement provide far. Someone nearly region car decision student color.\nSpring face lead save small research manage. Remain wear positive. Their remember option near left environment.",
+        "bio": "Production candidate science government fall consider boy. Go southern front vote vote morning environment. Stuff beat attention culture edge fish."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
