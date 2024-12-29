@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Mcintosh",
+    "age": 102,
+    "address": {
+        "street": "Brown Squares",
+        "city": "East Mary",
+        "state": "Maine",
+        "zip": "29411"
+    },
+    "contact": {
+        "phone": "756.981.6544",
+        "servicePhone": "800418658"
+    },
+    "birthday": "1923-05-02",
+    "ip": "206.80.184.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye often note mouth see through. Name much save machine foreign quickly.\nSpace our nature reveal. Go enough treatment adult reach floor security.",
+        "bio": "Number choice growth. Plant she glass film figure. Ability defense however range yes require without.\nAway miss yard. Scientist matter get eat happy show call team. Gas staff lead manage new."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
