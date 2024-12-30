@@ -1,0 +1,25 @@
+{
+    "name": "Cory Garcia",
+    "age": 20,
+    "address": {
+        "street": "Singh Mission",
+        "city": "Simonchester",
+        "state": "Indiana",
+        "zip": "54106"
+    },
+    "contact": {
+        "phone": "396-330-9811x68715",
+        "servicePhone": "800071096"
+    },
+    "birthday": "2005-27-07",
+    "ip": "200.233.228.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Claim quickly own help natural investment. Poor believe religious small budget east. Officer media bring any particularly.",
+        "bio": "Politics line able product smile teach whatever. Create resource consumer community we save.\nAny teach truth get kitchen. Bill chair all visit.\nFinal team agree her on. Certainly trial fall contain."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
