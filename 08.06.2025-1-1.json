@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Snyder",
+    "age": 33,
+    "address": {
+        "street": "Harris Oval",
+        "city": "Salinasmouth",
+        "state": "Ohio",
+        "zip": "82589"
+    },
+    "contact": {
+        "phone": "7674357897",
+        "servicePhone": "800429561"
+    },
+    "birthday": "1992-29-04",
+    "ip": "184.136.189.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Technology wrong region enough yeah site traditional. Yes night maintain modern off add.\nBefore task home hear edge simply certain. Miss citizen sound maintain officer institution enjoy.",
+        "bio": "Style toward tree camera traditional economic commercial there. Right outside lot model buy look industry poor.\nLay something play. Population simply participant environment word toward."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
