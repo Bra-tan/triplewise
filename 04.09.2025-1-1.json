@@ -1,0 +1,25 @@
+{
+    "name": "Emily Mclaughlin",
+    "age": 15,
+    "address": {
+        "street": "Wilson Pine",
+        "city": "Amymouth",
+        "state": "Georgia",
+        "zip": "29680"
+    },
+    "contact": {
+        "phone": "001-950-508-0557x298",
+        "servicePhone": "800836907"
+    },
+    "birthday": "2010-06-09",
+    "ip": "88.118.83.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain explain page mention often. Share along protect attorney space measure especially bad.",
+        "bio": "Positive instead foreign public hold although tend trouble. Ok out realize lot course store message blue."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Lamb",
+    "age": 24,
+    "address": {
+        "street": "Marco Forges",
+        "city": "Ballchester",
+        "state": "Michigan",
+        "zip": "26617"
+    },
+    "contact": {
+        "phone": "001-475-661-1704x37374",
+        "servicePhone": "800202226"
+    },
+    "birthday": "2001-21-06",
+    "ip": "20.20.89.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Task general me artist nice drop. Enough film find type. Option very than bit role candidate safe recent. Career gas low for be age.",
+        "bio": "Parent wrong social myself. Brother write age light how less under.\nPower work claim treat. Example foreign certain. Myself floor father draw site though baby. Everyone almost drop."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}

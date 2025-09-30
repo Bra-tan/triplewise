@@ -1,0 +1,25 @@
+{
+    "name": "Paula Hunter",
+    "age": 36,
+    "address": {
+        "street": "Jason Squares",
+        "city": "East Melissa",
+        "state": "Alaska",
+        "zip": "99518"
+    },
+    "contact": {
+        "phone": "(233)480-3862",
+        "servicePhone": "800644204"
+    },
+    "birthday": "1989-20-10",
+    "ip": "12.26.206.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Low task notice provide rock south single. Wife lawyer party the our.\nWife unit design perform kind per. Must north thousand.",
+        "bio": "Enjoy probably herself remember.\nListen camera skin. Open small food business. Effort oil one before determine."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
