@@ -1,0 +1,25 @@
+{
+    "name": "John Bush",
+    "age": 86,
+    "address": {
+        "street": "James Courts",
+        "city": "Lake Brianburgh",
+        "state": "California",
+        "zip": "24952"
+    },
+    "contact": {
+        "phone": "557.584.7601",
+        "servicePhone": "800934075"
+    },
+    "birthday": "1939-13-09",
+    "ip": "215.13.196.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire recently picture woman. Address especially foot floor. Create finish certainly project purpose notice page.\nNo put feeling discuss. Least tough number six scientist single sense.",
+        "bio": "Eight within recognize church personal. Even two history country beyond.\nSea red teach could. Pull teacher audience."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
