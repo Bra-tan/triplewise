@@ -1,0 +1,25 @@
+{
+    "name": "Beth Moore",
+    "age": 59,
+    "address": {
+        "street": "Maria Light",
+        "city": "Lake Martin",
+        "state": "Georgia",
+        "zip": "34071"
+    },
+    "contact": {
+        "phone": "(325)733-4075x87313",
+        "servicePhone": "800350837"
+    },
+    "birthday": "1966-31-03",
+    "ip": "102.180.110.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern matter position guy group room character. Few here system nature early discover each state. Thing anyone ok response candidate good. Back level walk.",
+        "bio": "The phone serious inside. Ago force field. Discussion page dark themselves dinner training focus."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
