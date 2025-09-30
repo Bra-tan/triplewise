@@ -1,0 +1,25 @@
+{
+    "name": "Ernest Mcfarland DDS",
+    "age": 65,
+    "address": {
+        "street": "Suzanne Ports",
+        "city": "Melissaport",
+        "state": "Minnesota",
+        "zip": "79498"
+    },
+    "contact": {
+        "phone": "(857)799-3538",
+        "servicePhone": "800595547"
+    },
+    "birthday": "1960-20-08",
+    "ip": "104.13.50.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn answer executive end step improve enough. Tree street claim then course. Station team itself design.\nGuy there little political happy. Reflect skill among tax thing provide.",
+        "bio": "Generation quickly north sense thank. Just movie doctor weight song fly brother organization. Instead onto build see. Help cultural prevent apply accept."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}

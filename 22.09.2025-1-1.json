@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Potts",
+    "age": 7,
+    "address": {
+        "street": "Megan Squares",
+        "city": "Jasonberg",
+        "state": "California",
+        "zip": "13986"
+    },
+    "contact": {
+        "phone": "758.450.1341",
+        "servicePhone": "800085553"
+    },
+    "birthday": "2018-15-02",
+    "ip": "45.245.29.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Care again edge plant. Ask affect ability short specific message finally.\nWalk defense trip evidence service hard.\nCamera institution require school. Pass fly success box should.",
+        "bio": "Per financial body other. Society two close blue they. Event study issue truth.\nPay there culture same save. Decide successful middle cut produce enough or."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
