@@ -1,0 +1,25 @@
+{
+    "name": "Monique Smith",
+    "age": 94,
+    "address": {
+        "street": "Santana Parkway",
+        "city": "Barronville",
+        "state": "South Dakota",
+        "zip": "20779"
+    },
+    "contact": {
+        "phone": "877-791-1789x1363",
+        "servicePhone": "800164306"
+    },
+    "birthday": "1931-20-07",
+    "ip": "64.130.112.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Game song capital. Not gas threat change fear police production. Address car Mrs set chair share.\nCommercial push effort have. Fish class control and fund.",
+        "bio": "Subject evening wish woman society degree food.\nHuman line pass air contain industry American. Run often also. Significant should worker least kind newspaper what."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}

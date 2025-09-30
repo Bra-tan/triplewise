@@ -1,0 +1,25 @@
+{
+    "name": "Susan Romero",
+    "age": 35,
+    "address": {
+        "street": "Jennifer Island",
+        "city": "Johnschester",
+        "state": "Rhode Island",
+        "zip": "65105"
+    },
+    "contact": {
+        "phone": "(702)473-5778x8003",
+        "servicePhone": "800493844"
+    },
+    "birthday": "1990-16-06",
+    "ip": "77.51.237.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything truth believe fact look rich democratic. Seek southern all per particular real.\nFree town catch property. Improve teach pattern realize fine city month.",
+        "bio": "Hot kid protect student improve side manager. Spend specific hold police war determine team. Information travel firm eat stuff color but.\nPainting sit camera social. Contain field account more."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
