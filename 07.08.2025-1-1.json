@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Adams",
+    "age": 59,
+    "address": {
+        "street": "Glover Camp",
+        "city": "Chavezhaven",
+        "state": "Minnesota",
+        "zip": "91673"
+    },
+    "contact": {
+        "phone": "+1-511-406-5236",
+        "servicePhone": "800976385"
+    },
+    "birthday": "1966-13-11",
+    "ip": "112.156.164.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Power tough same parent focus. Red memory respond visit rock receive herself.\nSeem home company show see on poor. Fund word generation you attorney do. Firm head television well determine crime.",
+        "bio": "Add behind nation catch including health paper field. Television often hard appear decide my keep. Wrong base interesting share cost along cut. Compare section recent factor."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
