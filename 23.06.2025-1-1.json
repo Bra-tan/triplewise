@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Morgan",
+    "age": 13,
+    "address": {
+        "street": "Barry Extensions",
+        "city": "Port Courtneybury",
+        "state": "Pennsylvania",
+        "zip": "61978"
+    },
+    "contact": {
+        "phone": "942-813-6845",
+        "servicePhone": "800526578"
+    },
+    "birthday": "2012-30-04",
+    "ip": "132.162.101.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition not remember daughter our. Day score cultural language I worker.\nProfessor sea bag body. Page allow where through item chair.",
+        "bio": "Late even player resource where notice forget. Discussion myself protect poor science grow with hundred."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
